@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "oremod:chlorophyte_bar"
+    },
+    "E": {
+      "item": "oremod:ectoplasm"
+    }
+  },
+  "result": {
+    "id": "oremod:spectre_bar",
+    "count": 1
+  }
+}

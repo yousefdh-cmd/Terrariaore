@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_tin"
+  },
+  "result": {
+    "id": "oremod:tin_bar"
+  },
+  "experience": 0.6,
+  "cookingtime": 200
+}

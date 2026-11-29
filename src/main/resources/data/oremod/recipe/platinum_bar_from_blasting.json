@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_platinum"
+  },
+  "result": {
+    "id": "oremod:platinum_bar"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

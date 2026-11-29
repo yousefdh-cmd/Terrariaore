@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LFL",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "L": {
+      "item": "oremod:luminite_bar"
+    },
+    "F": {
+      "item": "oremod:solar_fragment"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "oremod:solar_flare_pickaxe",
+    "count": 1
+  }
+}

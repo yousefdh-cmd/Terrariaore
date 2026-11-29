@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_adamantite"
+  },
+  "result": {
+    "id": "oremod:adamantite_bar"
+  },
+  "experience": 1.2,
+  "cookingtime": 200
+}

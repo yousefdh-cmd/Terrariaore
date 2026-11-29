@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oremod:pickaxe_axe",
+    "oremod:drax",
+    "oremod:spectre_digging_claw"
+  ]
+}

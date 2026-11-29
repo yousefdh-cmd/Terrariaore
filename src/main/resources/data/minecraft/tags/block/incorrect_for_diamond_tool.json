@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "oremod:mythril_ore",
+    "oremod:orichalcum_ore",
+    "oremod:adamantite_ore",
+    "oremod:titanium_ore",
+    "oremod:chlorophyte_ore"
+  ]
+}

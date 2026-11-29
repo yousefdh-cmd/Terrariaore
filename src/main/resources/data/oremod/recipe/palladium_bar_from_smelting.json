@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_palladium"
+  },
+  "result": {
+    "id": "oremod:palladium_bar"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:incorrect_for_iron_tool",
+    "oremod:demonite_ore",
+    "oremod:crimtane_ore",
+    "oremod:hellstone_ore",
+    "oremod:cobalt_ore",
+    "oremod:palladium_ore",
+    "oremod:mythril_ore",
+    "oremod:orichalcum_ore",
+    "oremod:adamantite_ore",
+    "oremod:titanium_ore",
+    "oremod:chlorophyte_ore"
+  ]
+}

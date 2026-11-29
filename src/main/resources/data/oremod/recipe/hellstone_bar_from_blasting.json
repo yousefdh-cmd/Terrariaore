@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_hellstone"
+  },
+  "result": {
+    "id": "oremod:hellstone_bar"
+  },
+  "experience": 0.9,
+  "cookingtime": 100
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "oremod:platinum_ore",
+    "oremod:meteorite_ore"
+  ]
+}

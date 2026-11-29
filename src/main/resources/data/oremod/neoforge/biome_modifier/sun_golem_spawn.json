@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "minecraft:desert",
+  "spawners": {
+    "type": "oremod:sun_golem",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

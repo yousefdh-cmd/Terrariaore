@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_cobalt"
+  },
+  "result": {
+    "id": "oremod:cobalt_bar"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

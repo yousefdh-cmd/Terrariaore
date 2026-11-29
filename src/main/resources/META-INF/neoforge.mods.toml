@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "oremod"
+version = "1.0.0"
+displayName = "Terraria Ores and Tools"
+description = '''
+Adds 17 ores, bars, 40 pickaxes, drills and special tools inspired by Terraria, plus the Sun Golem.
+'''
+
+[[dependencies.oremod]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.oremod]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

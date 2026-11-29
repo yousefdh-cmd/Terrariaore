@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_titanium"
+  },
+  "result": {
+    "id": "oremod:titanium_bar"
+  },
+  "experience": 1.2,
+  "cookingtime": 100
+}

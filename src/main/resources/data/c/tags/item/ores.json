@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "oremod:tin_ore",
+    "oremod:lead_ore",
+    "oremod:silver_ore",
+    "oremod:tungsten_ore",
+    "oremod:fossil_ore",
+    "oremod:platinum_ore",
+    "oremod:meteorite_ore",
+    "oremod:demonite_ore",
+    "oremod:crimtane_ore",
+    "oremod:hellstone_ore",
+    "oremod:cobalt_ore",
+    "oremod:palladium_ore",
+    "oremod:mythril_ore",
+    "oremod:orichalcum_ore",
+    "oremod:adamantite_ore",
+    "oremod:titanium_ore",
+    "oremod:chlorophyte_ore"
+  ]
+}

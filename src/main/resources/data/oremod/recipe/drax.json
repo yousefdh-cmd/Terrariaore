@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MBF",
+    "BGB",
+    "IB "
+  ],
+  "key": {
+    "B": {
+      "item": "oremod:hallowed_bar"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "M": {
+      "item": "oremod:soul_of_might"
+    },
+    "F": {
+      "item": "oremod:soul_of_fright"
+    },
+    "I": {
+      "item": "oremod:soul_of_sight"
+    }
+  },
+  "result": {
+    "id": "oremod:drax",
+    "count": 1
+  }
+}

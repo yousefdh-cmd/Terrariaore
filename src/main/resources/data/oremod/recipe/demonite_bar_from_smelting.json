@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "oremod:raw_demonite"
+  },
+  "result": {
+    "id": "oremod:demonite_bar"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

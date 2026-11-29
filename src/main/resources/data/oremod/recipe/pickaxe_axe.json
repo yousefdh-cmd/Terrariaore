@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "MSI",
+    " F "
+  ],
+  "key": {
+    "B": {
+      "item": "oremod:hallowed_bar"
+    },
+    "M": {
+      "item": "oremod:soul_of_might"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "I": {
+      "item": "oremod:soul_of_sight"
+    },
+    "F": {
+      "item": "oremod:soul_of_fright"
+    }
+  },
+  "result": {
+    "id": "oremod:pickaxe_axe",
+    "count": 1
+  }
+}

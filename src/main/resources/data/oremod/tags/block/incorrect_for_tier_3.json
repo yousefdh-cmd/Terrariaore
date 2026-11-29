@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "oremod:hellstone_ore",
+    "oremod:cobalt_ore",
+    "oremod:palladium_ore",
+    "oremod:mythril_ore",
+    "oremod:orichalcum_ore",
+    "oremod:adamantite_ore",
+    "oremod:titanium_ore",
+    "oremod:chlorophyte_ore"
+  ]
+}
